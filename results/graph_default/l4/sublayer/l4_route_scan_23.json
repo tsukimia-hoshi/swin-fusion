@@ -1,0 +1,2652 @@
+{
+  "metadata": {
+    "gpu_tag": "l4",
+    "device_name": "NVIDIA L4",
+    "compute_capability": "8.9",
+    "sm_count": 58,
+    "l2_bytes": 50331648,
+    "total_memory_bytes": 23659151360,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "tilelang": "0.1.15",
+    "nvidia_smi": "name, uuid, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], memory.total [MiB]\nNVIDIA L4, GPU-redacted, 580.82.07, P0, 2025 MHz, 6251 MHz, 23034 MiB",
+    "kernel_sha256": {
+      "_common.py": "8d402e7788cfba1b7fb37e0e6a5cc377ef91e8364e7598fc19f56f47b9dc0535",
+      "_runtime.py": "ea3d32e4f16820f46b1ad67a7b1e3436ec916239bea6aae9eecb84ebcd2b66af",
+      "ln_ffn_residual_block.py": "5aa8f25c97cfa6e9bce159f3bc2ce36720548170170e1eebfd64f3122f563e1b",
+      "ln_swin_attention_q1.py": "883fb974a0f1aa8fa83d7215aca2ed02ee89c034e15b0b67824a081a816d82b4",
+      "ln_swin_attention_q2.py": "8369c2815a2ed8b79578738277c9c1d727ff8d7764cc5f2b5282fdb3b12e95b7",
+      "ln_swin_attention_q3.py": "3b6c6e56ecaec0b3b565ebacadf25c0e325f6e2f57928f4ccf3b9e13655d8005",
+      "ln_swin_attention_q4.py": "0767eafe5e3017b983d82558ce42724c752493ac5d3c1c5f09882ab34cee94f8",
+      "ln_swin_attention_residual_block.py": "d61f2379e24ad85bcd102bb552b0b3b89466f26ccc79fb112cc05827a3b2dd30",
+      "ln_swin_transformer_block.py": "d6b08b27a4a0464d6088f29ecfc2e8ce964f081cdf7880c05d4d334d5bbd4413"
+    },
+    "timestamp_utc": "2026-11-20T06:51:35.886876+00:00"
+  },
+  "points": [
+    {
+      "name": "headnum_h1_hd48_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 48,
+      "h": 1,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.1500020264065824e-05,
+            "rel_l2": 8.00604605390831e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.07475200295448303,
+          "graph_round_medians_ms": [
+            0.07475200295448303,
+            0.07475200295448303,
+            0.07475200295448303,
+            0.07577600330114365,
+            0.07884799689054489
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.8946422642329708e-05,
+            "rel_l2": 0.00010333561086047821,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.06046400032937527,
+          "graph_round_medians_ms": [
+            0.06046400032937527,
+            0.060416001826524734,
+            0.06043200008571148,
+            0.06451199948787689,
+            0.06451199948787689
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.8951632227981463e-05,
+            "rel_l2": 0.00010335290265598721,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.04403200000524521,
+          "graph_round_medians_ms": [
+            0.04403200000524521,
+            0.04403200000524521,
+            0.04403200000524521,
+            0.04403200000524521,
+            0.04608000069856644
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.5183582945610397e-05,
+            "rel_l2": 9.248478727418729e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.062463998794555664,
+          "graph_round_medians_ms": [
+            0.062463998794555664,
+            0.062463998794555664,
+            0.062463998794555664,
+            0.062463998794555664,
+            0.06758400052785873
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.0623296475387178e-05,
+            "rel_l2": 7.698543500377871e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.09318400174379349,
+          "graph_round_medians_ms": [
+            0.09318400174379349,
+            0.09318400174379349,
+            0.09318400174379349,
+            0.10035199671983719,
+            0.09932799637317657
+          ]
+        }
+      },
+      "sweep": "headnum",
+      "value": 1
+    },
+    {
+      "name": "headnum_h2_hd48_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 96,
+      "h": 2,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.647832484915853e-06,
+            "rel_l2": 7.324552713357509e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.144896000623703,
+          "graph_round_medians_ms": [
+            0.13209599256515503,
+            0.13209599256515503,
+            0.1454080045223236,
+            0.144896000623703,
+            0.15462400019168854
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 119808')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.5288442227756605e-05,
+            "rel_l2": 9.257838039015523e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.1085439994931221,
+          "graph_round_medians_ms": [
+            0.0936960019171238,
+            0.09318400174379349,
+            0.10956799983978271,
+            0.1085439994931221,
+            0.1157120019197464
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.255165807378944e-05,
+            "rel_l2": 8.380417732852406e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.130048006772995,
+          "graph_round_medians_ms": [
+            0.10649599879980087,
+            0.10700799897313118,
+            0.130048006772995,
+            0.131071999669075,
+            0.1382399946451187
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.227710506820586e-06,
+            "rel_l2": 7.155047058252364e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.15667200088500977,
+          "graph_round_medians_ms": [
+            0.1382399946451187,
+            0.1382399946451187,
+            0.15667200088500977,
+            0.16486400365829468,
+            0.1658879965543747
+          ]
+        }
+      },
+      "sweep": "headnum",
+      "value": 2
+    },
+    {
+      "name": "headnum_h4_hd48_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.561206414015032e-06,
+            "rel_l2": 6.914353443405125e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3164159953594208,
+          "graph_round_medians_ms": [
+            0.26521599292755127,
+            0.3112959861755371,
+            0.3164159953594208,
+            0.3256320059299469,
+            0.3338240087032318
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 135168')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.3227323506725952e-05,
+            "rel_l2": 8.628137220043071e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2903040051460266,
+          "graph_round_medians_ms": [
+            0.24985599517822266,
+            0.24985599517822266,
+            0.2903040051460266,
+            0.32256001234054565,
+            0.29952000081539154
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.1222502507735044e-05,
+            "rel_l2": 7.925452769610027e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3481599986553192,
+          "graph_round_medians_ms": [
+            0.2836480140686035,
+            0.3235839903354645,
+            0.36454400420188904,
+            0.36556801199913025,
+            0.3481599986553192
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.36213439470157e-06,
+            "rel_l2": 6.851370292702694e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3102720081806183,
+          "graph_round_medians_ms": [
+            0.27136000990867615,
+            0.3041279911994934,
+            0.3102720081806183,
+            0.3199999928474426,
+            0.32870399951934814
+          ]
+        }
+      },
+      "sweep": "headnum",
+      "value": 4
+    },
+    {
+      "name": "headnum_h8_hd48_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 384,
+      "h": 8,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.176015398930758e-06,
+            "rel_l2": 6.793430136145195e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.9108480215072632,
+          "graph_round_medians_ms": [
+            0.9461759924888611,
+            0.9108480215072632,
+            0.8550400137901306,
+            0.8089600205421448,
+            1.0439679622650146
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 135168')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.2172940841992386e-05,
+            "rel_l2": 8.264053715070126e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.2503039836883545,
+          "graph_round_medians_ms": [
+            1.0879999995231628,
+            1.2503039836883545,
+            1.2472319602966309,
+            1.2902400493621826,
+            1.4172159433364868
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.0684831067919731e-05,
+            "rel_l2": 7.729263381799848e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.0291199684143066,
+          "graph_round_medians_ms": [
+            1.132032036781311,
+            1.0291199684143066,
+            0.9953280091285706,
+            1.0147839784622192,
+            1.0828800201416016
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 7.967575584189035e-06,
+            "rel_l2": 6.68074383431552e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.796671986579895,
+          "graph_round_medians_ms": [
+            0.796671986579895,
+            0.7946239709854126,
+            0.7905279994010925,
+            0.8529919981956482,
+            0.8069120049476624
+          ]
+        }
+      },
+      "sweep": "headnum",
+      "value": 8
+    },
+    {
+      "name": "headdim_h4_hd16_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 64,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.0147137800231576e-05,
+            "rel_l2": 7.526217576817253e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.17100800573825836,
+          "graph_round_medians_ms": [
+            0.1515520066022873,
+            0.15360000729560852,
+            0.17100800573825836,
+            0.17203199863433838,
+            0.17612800002098083
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.6878733731573448e-05,
+            "rel_l2": 9.754249678548232e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.15718399733304977,
+          "graph_round_medians_ms": [
+            0.14643199741840363,
+            0.15718399733304977,
+            0.15667200088500977,
+            0.1740799993276596,
+            0.17919999361038208
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.6878733731573448e-05,
+            "rel_l2": 9.754249678548232e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.0942080020904541,
+          "graph_round_medians_ms": [
+            0.09011200070381165,
+            0.0942080020904541,
+            0.0942080020904541,
+            0.1013759970664978,
+            0.10444799810647964
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.3565360859502107e-05,
+            "rel_l2": 8.759425346897774e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.07475200295448303,
+          "graph_round_medians_ms": [
+            0.07168000191450119,
+            0.07372800260782242,
+            0.07475200295448303,
+            0.08191999793052673,
+            0.08396799862384796
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.012769280350767e-05,
+            "rel_l2": 7.525932599171112e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.1372160017490387,
+          "graph_round_medians_ms": [
+            0.12083200365304947,
+            0.12595200538635254,
+            0.1372160017490387,
+            0.1372160017490387,
+            0.14028799533843994
+          ]
+        }
+      },
+      "sweep": "headdim",
+      "value": 16
+    },
+    {
+      "name": "headdim_h4_hd32_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 128,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.330575267085806e-06,
+            "rel_l2": 7.19040679937675e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.22067199647426605,
+          "graph_round_medians_ms": [
+            0.19353599846363068,
+            0.19353599846363068,
+            0.22118400037288666,
+            0.22067199647426605,
+            0.23552000522613525
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 104448')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.4364168237079866e-05,
+            "rel_l2": 8.978096172869408e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.16486400365829468,
+          "graph_round_medians_ms": [
+            0.13516800105571747,
+            0.13516800105571747,
+            0.16486400365829468,
+            0.17919999361038208,
+            0.17817600071430206
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.2087841241736896e-05,
+            "rel_l2": 8.211193715049211e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.19660800695419312,
+          "graph_round_medians_ms": [
+            0.1515520066022873,
+            0.15667200088500977,
+            0.19660800695419312,
+            0.21299199759960175,
+            0.2099200040102005
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.068515282706358e-06,
+            "rel_l2": 7.109286595581219e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.187391996383667,
+          "graph_round_medians_ms": [
+            0.16179199516773224,
+            0.16179199516773224,
+            0.187391996383667,
+            0.20121599733829498,
+            0.20070399343967438
+          ]
+        }
+      },
+      "sweep": "headdim",
+      "value": 32
+    },
+    {
+      "name": "headdim_h4_hd48_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.561206414015032e-06,
+            "rel_l2": 6.914353443405125e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3164159953594208,
+          "graph_round_medians_ms": [
+            0.26521599292755127,
+            0.3112959861755371,
+            0.3164159953594208,
+            0.3256320059299469,
+            0.3338240087032318
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 135168')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.3227323506725952e-05,
+            "rel_l2": 8.628137220043071e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2903040051460266,
+          "graph_round_medians_ms": [
+            0.24985599517822266,
+            0.24985599517822266,
+            0.2903040051460266,
+            0.32256001234054565,
+            0.29952000081539154
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.1222502507735044e-05,
+            "rel_l2": 7.925452769610027e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3481599986553192,
+          "graph_round_medians_ms": [
+            0.2836480140686035,
+            0.3235839903354645,
+            0.36454400420188904,
+            0.36556801199913025,
+            0.3481599986553192
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.36213439470157e-06,
+            "rel_l2": 6.851370292702694e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3102720081806183,
+          "graph_round_medians_ms": [
+            0.27136000990867615,
+            0.3041279911994934,
+            0.3102720081806183,
+            0.3199999928474426,
+            0.32870399951934814
+          ]
+        }
+      },
+      "sweep": "headdim",
+      "value": 48
+    },
+    {
+      "name": "headdim_h4_hd64_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 256,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.283162969746627e-06,
+            "rel_l2": 6.83241996298739e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.42188799381256104,
+          "graph_round_medians_ms": [
+            0.3481599986553192,
+            0.3486720025539398,
+            0.4536319971084595,
+            0.42188799381256104,
+            0.42188799381256104
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "ValueError('Q1 window buffers exceed shared memory for C=256, heads=4, W=16.')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.2585455806402024e-05,
+            "rel_l2": 8.437730561093121e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.5120000243186951,
+          "graph_round_medians_ms": [
+            0.34303998947143555,
+            0.5120000243186951,
+            0.536575973033905,
+            0.535040020942688,
+            0.5120000243186951
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 124928')"
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.264702955784742e-06,
+            "rel_l2": 6.820329820327467e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.48947200179100037,
+          "graph_round_medians_ms": [
+            0.4331519901752472,
+            0.48947200179100037,
+            0.5160959959030151,
+            0.48947200179100037,
+            0.48947200179100037
+          ]
+        }
+      },
+      "sweep": "headdim",
+      "value": 64
+    },
+    {
+      "name": "window_h4_hd32_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 128,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.575860551383812e-05,
+            "rel_l2": 9.441748915592574e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.12083200365304947,
+          "graph_round_medians_ms": [
+            0.1085439994931221,
+            0.11059200018644333,
+            0.12083200365304947,
+            0.12083200365304947,
+            0.12697599828243256
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.2884891222929582e-05,
+            "rel_l2": 0.00011358243405615588,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.08499199897050858,
+          "graph_round_medians_ms": [
+            0.06860800087451935,
+            0.06860800087451935,
+            0.08499199897050858,
+            0.08499199897050858,
+            0.09011200070381165
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.321300416951999e-05,
+            "rel_l2": 0.0001143380644392007,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.09216000139713287,
+          "graph_round_medians_ms": [
+            0.09216000139713287,
+            0.09113600105047226,
+            0.09113600105047226,
+            0.11212800070643425,
+            0.11878400295972824
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.0903073163935915e-05,
+            "rel_l2": 0.00010851813752265106,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.08601599931716919,
+          "graph_round_medians_ms": [
+            0.08601599931716919,
+            0.08601599931716919,
+            0.08601599931716919,
+            0.10342399775981903,
+            0.10956799983978271
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.5429242921527475e-05,
+            "rel_l2": 9.340556068410184e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.14336000382900238,
+          "graph_round_medians_ms": [
+            0.12390399724245071,
+            0.12390399724245071,
+            0.14336000382900238,
+            0.14336000382900238,
+            0.15052799880504608
+          ]
+        }
+      },
+      "sweep": "window",
+      "value": 8
+    },
+    {
+      "name": "window_h4_hd32_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 128,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.330575267085806e-06,
+            "rel_l2": 7.19040679937675e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.22067199647426605,
+          "graph_round_medians_ms": [
+            0.19353599846363068,
+            0.19353599846363068,
+            0.22118400037288666,
+            0.22067199647426605,
+            0.23552000522613525
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 104448')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.4364168237079866e-05,
+            "rel_l2": 8.978096172869408e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.16486400365829468,
+          "graph_round_medians_ms": [
+            0.13516800105571747,
+            0.13516800105571747,
+            0.16486400365829468,
+            0.17919999361038208,
+            0.17817600071430206
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.2087841241736896e-05,
+            "rel_l2": 8.211193715049211e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.19660800695419312,
+          "graph_round_medians_ms": [
+            0.1515520066022873,
+            0.15667200088500977,
+            0.19660800695419312,
+            0.21299199759960175,
+            0.2099200040102005
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.068515282706358e-06,
+            "rel_l2": 7.109286595581219e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.187391996383667,
+          "graph_round_medians_ms": [
+            0.16179199516773224,
+            0.16179199516773224,
+            0.187391996383667,
+            0.20121599733829498,
+            0.20070399343967438
+          ]
+        }
+      },
+      "sweep": "window",
+      "value": 16
+    },
+    {
+      "name": "window_h4_hd32_w32",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 128,
+      "h": 4,
+      "w": 32,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 6.47084743832238e-06,
+            "rel_l2": 6.0328247790340644e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.694271981716156,
+          "graph_round_medians_ms": [
+            0.6594560146331787,
+            0.7106559872627258,
+            0.7096319794654846,
+            0.694271981716156,
+            0.6871039867401123
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "ValueError('Q1 window buffers exceed shared memory for C=128, heads=4, W=32.')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.1109537808806635e-05,
+            "rel_l2": 7.872918146125464e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.41471999883651733,
+          "graph_round_medians_ms": [
+            0.31436800956726074,
+            0.4249600023031235,
+            0.4285439997911453,
+            0.41471999883651733,
+            0.4136959910392761
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 217088')"
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 5.961652277619578e-06,
+            "rel_l2": 5.797089599624686e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3834879994392395,
+          "graph_round_medians_ms": [
+            0.32153600454330444,
+            0.3696640133857727,
+            0.40243199467658997,
+            0.3978240042924881,
+            0.3834879994392395
+          ]
+        }
+      },
+      "sweep": "window",
+      "value": 32
+    },
+    {
+      "name": "headnum_h1_hd48_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 48,
+      "h": 1,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.785247150110081e-05,
+            "rel_l2": 0.00010059086893749255,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.04710400104522705,
+          "graph_round_medians_ms": [
+            0.04710400104522705,
+            0.04710400104522705,
+            0.04710400104522705,
+            0.04710400104522705,
+            0.04710400104522705
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.6973917556460947e-05,
+            "rel_l2": 0.00012373021336805243,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.021503999829292297,
+          "graph_round_medians_ms": [
+            0.021503999829292297,
+            0.021503999829292297,
+            0.021503999829292297,
+            0.021503999829292297,
+            0.021503999829292297
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.7055568352807313e-05,
+            "rel_l2": 0.00012343692540564083,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.03174399957060814,
+          "graph_round_medians_ms": [
+            0.03174399957060814,
+            0.03174399957060814,
+            0.03174399957060814,
+            0.03174399957060814,
+            0.03174399957060814
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.322430009371601e-05,
+            "rel_l2": 0.00011417907107932715,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.028672000393271446,
+          "graph_round_medians_ms": [
+            0.02816000021994114,
+            0.028672000393271446,
+            0.028672000393271446,
+            0.028672000393271446,
+            0.028672000393271446
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.7174097592942417e-05,
+            "rel_l2": 9.786719098850846e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.08089599758386612,
+          "graph_round_medians_ms": [
+            0.08089599758386612,
+            0.0798719972372055,
+            0.08089599758386612,
+            0.08089599758386612,
+            0.08089599758386612
+          ]
+        }
+      },
+      "sweep": "headnum_w8",
+      "value": 1
+    },
+    {
+      "name": "headnum_h2_hd48_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 96,
+      "h": 2,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.599203096702695e-05,
+            "rel_l2": 9.476645270724702e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.08294399827718735,
+          "graph_round_medians_ms": [
+            0.08294399827718735,
+            0.08294399827718735,
+            0.08294399827718735,
+            0.08396799862384796,
+            0.09216000139713287
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.3534359570476227e-05,
+            "rel_l2": 0.00011520625167290506,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.04915200173854828,
+          "graph_round_medians_ms": [
+            0.04915200173854828,
+            0.04915200173854828,
+            0.04915200173854828,
+            0.060416001826524734,
+            0.060416001826524734
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.4001774363568984e-05,
+            "rel_l2": 0.00011642322212469913,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.06860800087451935,
+          "graph_round_medians_ms": [
+            0.06860800087451935,
+            0.06860800087451935,
+            0.06860800087451935,
+            0.0798719972372055,
+            0.08089599758386612
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.1210827981121838e-05,
+            "rel_l2": 0.00010936916187914652,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.05632000043988228,
+          "graph_round_medians_ms": [
+            0.05632000043988228,
+            0.055296000093221664,
+            0.05632000043988228,
+            0.0655359998345375,
+            0.0655359998345375
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.5760884707560763e-05,
+            "rel_l2": 9.458575652877747e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.11161600053310394,
+          "graph_round_medians_ms": [
+            0.11059200018644333,
+            0.11161600053310394,
+            0.11161600053310394,
+            0.12902399897575378,
+            0.12902399897575378
+          ]
+        }
+      },
+      "sweep": "headnum_w8",
+      "value": 2
+    },
+    {
+      "name": "headnum_h4_hd48_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.548703949083574e-05,
+            "rel_l2": 9.323164069145477e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.21299199759960175,
+          "graph_round_medians_ms": [
+            0.17715199291706085,
+            0.19404800236225128,
+            0.21299199759960175,
+            0.21299199759960175,
+            0.21606400609016418
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.236405089206528e-05,
+            "rel_l2": 0.00011232616792299386,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.15360000729560852,
+          "graph_round_medians_ms": [
+            0.10649599879980087,
+            0.14028799533843994,
+            0.15360000729560852,
+            0.15360000729560852,
+            0.15564799308776855
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.2817490389570594e-05,
+            "rel_l2": 0.00011345220327374815,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.21196800470352173,
+          "graph_round_medians_ms": [
+            0.15564799308776855,
+            0.1950720027089119,
+            0.21299199759960175,
+            0.21196800470352173,
+            0.21606400609016418
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.0499535821727477e-05,
+            "rel_l2": 0.00010740979469341965,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.20377600193023682,
+          "graph_round_medians_ms": [
+            0.14847999811172485,
+            0.18534399569034576,
+            0.20377600193023682,
+            0.20377600193023682,
+            0.20684799551963806
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.5118537703529e-05,
+            "rel_l2": 9.226594892472509e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2611199915409088,
+          "graph_round_medians_ms": [
+            0.2099200040102005,
+            0.2385919988155365,
+            0.2611199915409088,
+            0.26521599292755127,
+            0.26521599292755127
+          ]
+        }
+      },
+      "sweep": "headnum_w8",
+      "value": 4
+    },
+    {
+      "name": "headnum_h8_hd48_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 384,
+      "h": 8,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.5082576283020899e-05,
+            "rel_l2": 9.214984477130028e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.6113280057907104,
+          "graph_round_medians_ms": [
+            0.6538240015506744,
+            0.5759999752044678,
+            0.5780479907989502,
+            0.6113280057907104,
+            0.638975977897644
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.1556767023866996e-05,
+            "rel_l2": 0.0001102261877259016,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.06496000289917,
+          "graph_round_medians_ms": [
+            1.0900479555130005,
+            0.9922559857368469,
+            0.8765439987182617,
+            1.0751999616622925,
+            1.06496000289917
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.18851855606772e-05,
+            "rel_l2": 0.00011100240751799318,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.7741439938545227,
+          "graph_round_medians_ms": [
+            0.7828480005264282,
+            0.7557120025157928,
+            0.6993920207023621,
+            0.7741439938545227,
+            0.8791039884090424
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.0072613551747054e-05,
+            "rel_l2": 0.0001063058033138635,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.6297599971294403,
+          "graph_round_medians_ms": [
+            0.6865919828414917,
+            0.6297599971294403,
+            0.59443199634552,
+            0.6318079829216003,
+            0.5693439841270447
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.4825767721049488e-05,
+            "rel_l2": 9.134550124560465e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.7823359966278076,
+          "graph_round_medians_ms": [
+            0.8002560138702393,
+            0.7987200021743774,
+            0.7649279832839966,
+            0.7823359966278076,
+            0.7751680016517639
+          ]
+        }
+      },
+      "sweep": "headnum_w8",
+      "value": 8
+    },
+    {
+      "name": "headdim_h4_hd16_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 64,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.681275352893863e-05,
+            "rel_l2": 9.756999459012009e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.0727040022611618,
+          "graph_round_medians_ms": [
+            0.0727040022611618,
+            0.0727040022611618,
+            0.0727040022611618,
+            0.0727040022611618,
+            0.0798719972372055
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.5292709324276075e-05,
+            "rel_l2": 0.00011993087732262108,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.03788800165057182,
+          "graph_round_medians_ms": [
+            0.03788800165057182,
+            0.03788800165057182,
+            0.03788800165057182,
+            0.03788800165057182,
+            0.03788800165057182
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.5668665330158547e-05,
+            "rel_l2": 0.00012034777798705296,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.05119999870657921,
+          "graph_round_medians_ms": [
+            0.05119999870657921,
+            0.0506879985332489,
+            0.050175998359918594,
+            0.05119999870657921,
+            0.055296000093221664
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.2058937247493304e-05,
+            "rel_l2": 0.00011151413828291739,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.04095999896526337,
+          "graph_round_medians_ms": [
+            0.04095999896526337,
+            0.04095999896526337,
+            0.04095999896526337,
+            0.04095999896526337,
+            0.04505600035190582
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.6801239326014183e-05,
+            "rel_l2": 9.749817791362479e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.09011200070381165,
+          "graph_round_medians_ms": [
+            0.09011200070381165,
+            0.09011200070381165,
+            0.09011200070381165,
+            0.09011200070381165,
+            0.09011200070381165
+          ]
+        }
+      },
+      "sweep": "headdim_w8",
+      "value": 16
+    },
+    {
+      "name": "headdim_h4_hd32_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 128,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.575860551383812e-05,
+            "rel_l2": 9.441748915592574e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.12083200365304947,
+          "graph_round_medians_ms": [
+            0.1085439994931221,
+            0.11059200018644333,
+            0.12083200365304947,
+            0.12083200365304947,
+            0.12697599828243256
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.2884891222929582e-05,
+            "rel_l2": 0.00011358243405615588,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.08499199897050858,
+          "graph_round_medians_ms": [
+            0.06860800087451935,
+            0.06860800087451935,
+            0.08499199897050858,
+            0.08499199897050858,
+            0.09011200070381165
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.321300416951999e-05,
+            "rel_l2": 0.0001143380644392007,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.09216000139713287,
+          "graph_round_medians_ms": [
+            0.09216000139713287,
+            0.09113600105047226,
+            0.09113600105047226,
+            0.11212800070643425,
+            0.11878400295972824
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 2.0903073163935915e-05,
+            "rel_l2": 0.00010851813752265106,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.08601599931716919,
+          "graph_round_medians_ms": [
+            0.08601599931716919,
+            0.08601599931716919,
+            0.08601599931716919,
+            0.10342399775981903,
+            0.10956799983978271
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.5429242921527475e-05,
+            "rel_l2": 9.340556068410184e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.14336000382900238,
+          "graph_round_medians_ms": [
+            0.12390399724245071,
+            0.12390399724245071,
+            0.14336000382900238,
+            0.14336000382900238,
+            0.15052799880504608
+          ]
+        }
+      },
+      "sweep": "headdim_w8",
+      "value": 32
+    },
+    {
+      "name": "headdim_h4_hd48_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.548703949083574e-05,
+            "rel_l2": 9.323164069145477e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.21299199759960175,
+          "graph_round_medians_ms": [
+            0.17715199291706085,
+            0.19404800236225128,
+            0.21299199759960175,
+            0.21299199759960175,
+            0.21606400609016418
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.236405089206528e-05,
+            "rel_l2": 0.00011232616792299386,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.15360000729560852,
+          "graph_round_medians_ms": [
+            0.10649599879980087,
+            0.14028799533843994,
+            0.15360000729560852,
+            0.15360000729560852,
+            0.15564799308776855
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.2817490389570594e-05,
+            "rel_l2": 0.00011345220327374815,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.21196800470352173,
+          "graph_round_medians_ms": [
+            0.15564799308776855,
+            0.1950720027089119,
+            0.21299199759960175,
+            0.21196800470352173,
+            0.21606400609016418
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.0499535821727477e-05,
+            "rel_l2": 0.00010740979469341965,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.20377600193023682,
+          "graph_round_medians_ms": [
+            0.14847999811172485,
+            0.18534399569034576,
+            0.20377600193023682,
+            0.20377600193023682,
+            0.20684799551963806
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.5118537703529e-05,
+            "rel_l2": 9.226594892472509e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2611199915409088,
+          "graph_round_medians_ms": [
+            0.2099200040102005,
+            0.2385919988155365,
+            0.2611199915409088,
+            0.26521599292755127,
+            0.26521599292755127
+          ]
+        }
+      },
+      "sweep": "headdim_w8",
+      "value": 48
+    },
+    {
+      "name": "headdim_h4_hd64_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 256,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.4996392565080896e-05,
+            "rel_l2": 9.190354961001369e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2826240062713623,
+          "graph_round_medians_ms": [
+            0.22630399465560913,
+            0.27955201268196106,
+            0.28620800375938416,
+            0.2826240062713623,
+            0.2887679934501648
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.1677769836969674e-05,
+            "rel_l2": 0.00011045322010725547,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2606080025434494,
+          "graph_round_medians_ms": [
+            0.21299199759960175,
+            0.2606080025434494,
+            0.2539519965648651,
+            0.26521599292755127,
+            0.27136000990867615
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.205039345426485e-05,
+            "rel_l2": 0.00011154015556426415,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3409920036792755,
+          "graph_round_medians_ms": [
+            0.27699199318885803,
+            0.3271680027246475,
+            0.3409920036792755,
+            0.3543039858341217,
+            0.35020801424980164
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.9959905330324546e-05,
+            "rel_l2": 0.00010598457536132337,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2693119943141937,
+          "graph_round_medians_ms": [
+            0.21196800470352173,
+            0.26214399933815,
+            0.2693119943141937,
+            0.27238398790359497,
+            0.27238398790359497
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.498908477515215e-05,
+            "rel_l2": 9.18202514132616e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.44646400213241577,
+          "graph_round_medians_ms": [
+            0.39423999190330505,
+            0.43007999658584595,
+            0.44646400213241577,
+            0.45260798931121826,
+            0.449535995721817
+          ]
+        }
+      },
+      "sweep": "headdim_w8",
+      "value": 64
+    },
+    {
+      "name": "headdim_h4_hd96_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 384,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.5091689419932663e-05,
+            "rel_l2": 9.220455022803321e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.6215680241584778,
+          "graph_round_medians_ms": [
+            0.6215680241584778,
+            0.6021119952201843,
+            0.6533120274543762,
+            0.6133760213851929,
+            0.6292479932308197
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.3692715330980718e-05,
+            "rel_l2": 0.00011556926753806573,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.0926079750061035,
+          "graph_round_medians_ms": [
+            1.1033599972724915,
+            1.0926079750061035,
+            1.1673599481582642,
+            0.9625599980354309,
+            0.9292799830436707
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.1813026251038536e-05,
+            "rel_l2": 0.00011086505238018168,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.7219200134277344,
+          "graph_round_medians_ms": [
+            0.7342079877853394,
+            0.7219200134277344,
+            0.7065600156784058,
+            0.7413759827613831,
+            0.6952959895133972
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.9905379303963855e-05,
+            "rel_l2": 0.0001057789899861897,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.634880006313324,
+          "graph_round_medians_ms": [
+            0.5478399991989136,
+            0.6461439728736877,
+            0.6205440163612366,
+            0.634880006313324,
+            0.6824960112571716
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.4800398275838234e-05,
+            "rel_l2": 9.14369242603746e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.7639039754867554,
+          "graph_round_medians_ms": [
+            0.7598080039024353,
+            0.7674880027770996,
+            0.7961599826812744,
+            0.7639039754867554,
+            0.7454720139503479
+          ]
+        }
+      },
+      "sweep": "headdim_w8",
+      "value": 96
+    },
+    {
+      "name": "window_h4_hd48_w8",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 8,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.548703949083574e-05,
+            "rel_l2": 9.323164069145477e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.21299199759960175,
+          "graph_round_medians_ms": [
+            0.17715199291706085,
+            0.19404800236225128,
+            0.21299199759960175,
+            0.21299199759960175,
+            0.21606400609016418
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.236405089206528e-05,
+            "rel_l2": 0.00011232616792299386,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.15360000729560852,
+          "graph_round_medians_ms": [
+            0.10649599879980087,
+            0.14028799533843994,
+            0.15360000729560852,
+            0.15360000729560852,
+            0.15564799308776855
+          ]
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.2817490389570594e-05,
+            "rel_l2": 0.00011345220327374815,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.21196800470352173,
+          "graph_round_medians_ms": [
+            0.15564799308776855,
+            0.1950720027089119,
+            0.21299199759960175,
+            0.21196800470352173,
+            0.21606400609016418
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 2.0499535821727477e-05,
+            "rel_l2": 0.00010740979469341965,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.20377600193023682,
+          "graph_round_medians_ms": [
+            0.14847999811172485,
+            0.18534399569034576,
+            0.20377600193023682,
+            0.20377600193023682,
+            0.20684799551963806
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.5118537703529e-05,
+            "rel_l2": 9.226594892472509e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2611199915409088,
+          "graph_round_medians_ms": [
+            0.2099200040102005,
+            0.2385919988155365,
+            0.2611199915409088,
+            0.26521599292755127,
+            0.26521599292755127
+          ]
+        }
+      },
+      "sweep": "window_hd48",
+      "value": 8
+    },
+    {
+      "name": "window_h4_hd48_w16",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 16,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.561206414015032e-06,
+            "rel_l2": 6.914353443405125e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3164159953594208,
+          "graph_round_medians_ms": [
+            0.26521599292755127,
+            0.3112959861755371,
+            0.3164159953594208,
+            0.3256320059299469,
+            0.3338240087032318
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 135168')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 1.3227323506725952e-05,
+            "rel_l2": 8.628137220043071e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.2903040051460266,
+          "graph_round_medians_ms": [
+            0.24985599517822266,
+            0.24985599517822266,
+            0.2903040051460266,
+            0.32256001234054565,
+            0.29952000081539154
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.1222502507735044e-05,
+            "rel_l2": 7.925452769610027e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3481599986553192,
+          "graph_round_medians_ms": [
+            0.2836480140686035,
+            0.3235839903354645,
+            0.36454400420188904,
+            0.36556801199913025,
+            0.3481599986553192
+          ]
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 8.36213439470157e-06,
+            "rel_l2": 6.851370292702694e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.3102720081806183,
+          "graph_round_medians_ms": [
+            0.27136000990867615,
+            0.3041279911994934,
+            0.3102720081806183,
+            0.3199999928474426,
+            0.32870399951934814
+          ]
+        }
+      },
+      "sweep": "window_hd48",
+      "value": 16
+    },
+    {
+      "name": "window_h4_hd48_w32",
+      "B": 1,
+      "H": 128,
+      "W": 128,
+      "N": 16384,
+      "C": 192,
+      "h": 4,
+      "w": 32,
+      "shifts": [
+        0
+      ],
+      "variants": {
+        "torch_ref/s0": {
+          "tag": "torch_ref",
+          "group": "baseline",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 5.7703718994162045e-06,
+            "rel_l2": 5.6822661381404646e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.8355839848518372,
+          "graph_round_medians_ms": [
+            0.7449600100517273,
+            0.8683519959449768,
+            0.8094720244407654,
+            0.8355839848518372,
+            0.8355839848518372
+          ]
+        },
+        "q1/s0": {
+          "tag": "q1",
+          "group": "q1",
+          "shift": 0,
+          "status": "failed",
+          "error": "ValueError('Q1 window buffers exceed shared memory for C=192, heads=4, W=32.')"
+        },
+        "q2/s0": {
+          "tag": "q2",
+          "group": "q2",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 9.542176485410891e-06,
+            "rel_l2": 7.326624213293356e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.7208960056304932,
+          "graph_round_medians_ms": [
+            0.7208960056304932,
+            0.705024003982544,
+            0.6947839856147766,
+            0.7208960056304932,
+            0.7388160228729248
+          ]
+        },
+        "q3/s0": {
+          "tag": "q3",
+          "group": "q3",
+          "shift": 0,
+          "status": "failed",
+          "error": "InternalError('Failed to set the allowed dynamic shared memory size to 321536')"
+        },
+        "q4/s0": {
+          "tag": "q4",
+          "group": "q4",
+          "shift": 0,
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 5.394655090640299e-06,
+            "rel_l2": 5.4994114431722916e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.6184960007667542,
+          "graph_round_medians_ms": [
+            0.5611519813537598,
+            0.6328319907188416,
+            0.6072319746017456,
+            0.6184960007667542,
+            0.6548479795455933
+          ]
+        }
+      },
+      "sweep": "window_hd48",
+      "value": 32
+    }
+  ]
+}

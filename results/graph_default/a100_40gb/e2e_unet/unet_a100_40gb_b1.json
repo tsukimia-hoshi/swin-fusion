@@ -1,0 +1,518 @@
+{
+  "metadata": {
+    "gpu_tag": "a100_40gb",
+    "device_name": "NVIDIA A100-SXM4-40GB",
+    "compute_capability": "8.0",
+    "sm_count": 108,
+    "l2_bytes": 41943040,
+    "total_memory_bytes": 42405855232,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "tilelang": "0.1.15",
+    "nvidia_smi": "name, uuid, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], memory.total [MiB]\nNVIDIA A100-SXM4-40GB, GPU-redacted, 580.82.07, P0, 1095 MHz, 1215 MHz, 40960 MiB",
+    "kernel_sha256": {
+      "_common.py": "8d402e7788cfba1b7fb37e0e6a5cc377ef91e8364e7598fc19f56f47b9dc0535",
+      "_runtime.py": "ea3d32e4f16820f46b1ad67a7b1e3436ec916239bea6aae9eecb84ebcd2b66af",
+      "ln_ffn_residual_block.py": "5aa8f25c97cfa6e9bce159f3bc2ce36720548170170e1eebfd64f3122f563e1b",
+      "ln_swin_attention_q1.py": "883fb974a0f1aa8fa83d7215aca2ed02ee89c034e15b0b67824a081a816d82b4",
+      "ln_swin_attention_q2.py": "8369c2815a2ed8b79578738277c9c1d727ff8d7764cc5f2b5282fdb3b12e95b7",
+      "ln_swin_attention_q3.py": "3b6c6e56ecaec0b3b565ebacadf25c0e325f6e2f57928f4ccf3b9e13655d8005",
+      "ln_swin_attention_q4.py": "0767eafe5e3017b983d82558ce42724c752493ac5d3c1c5f09882ab34cee94f8",
+      "ln_swin_attention_residual_block.py": "d61f2379e24ad85bcd102bb552b0b3b89466f26ccc79fb112cc05827a3b2dd30",
+      "ln_swin_transformer_block.py": "d6b08b27a4a0464d6088f29ecfc2e8ce964f081cdf7880c05d4d334d5bbd4413"
+    },
+    "timestamp_utc": "2026-11-20T08:04:10.559317+00:00"
+  },
+  "batch": 1,
+  "program_key": "unet_b1",
+  "plan": {
+    "enc.0.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.2.0": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.1": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.2": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.3": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.4": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.5": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.6": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.7": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "dec.0.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    }
+  },
+  "full_network": {
+    "torch_ref": {
+      "ms": 25.292800903320312,
+      "round_medians_ms": [
+        25.285120010375977,
+        25.294336318969727,
+        25.290752410888672,
+        25.293824195861816,
+        25.292800903320312
+      ],
+      "round_spread_rel": 0.00036438465747540554
+    },
+    "selected": {
+      "ms": 11.035648345947266,
+      "round_medians_ms": [
+        11.035136222839355,
+        11.034624099731445,
+        11.035648345947266,
+        11.03667163848877,
+        11.03769588470459
+      ],
+      "round_spread_rel": 0.00027835111058722837
+    }
+  },
+  "correctness": {
+    "finite": true,
+    "max_abs": 0.00390625,
+    "mean_abs": 0.0006256275810301304,
+    "rel_l2": 0.00151592645521069,
+    "pass": true
+  },
+  "blocks": [
+    {
+      "name": "enc.0.0",
+      "shape": {
+        "B": 1,
+        "H": 512,
+        "W": 512,
+        "C": 64,
+        "h": 1,
+        "w": 8,
+        "r": 2,
+        "shift": 0
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00014656703569926322,
+        "rel_l2": 0.00041810069615776644,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 0.8591359853744507,
+          "round_medians_ms": [
+            0.8591359853744507,
+            0.8591359853744507,
+            0.8581119775772095,
+            0.8581119775772095,
+            0.8591359853744507
+          ],
+          "round_spread_rel": 0.0011919042091979206
+        },
+        "selected": {
+          "ms": 0.2887679934501648,
+          "round_medians_ms": [
+            0.2887679934501648,
+            0.2892799973487854,
+            0.2887679934501648,
+            0.2887679934501648,
+            0.289792001247406
+          ],
+          "round_spread_rel": 0.0035461263729629124
+        }
+      },
+      "speedup": 2.9751773217994093
+    },
+    {
+      "name": "enc.0.1",
+      "shape": {
+        "B": 1,
+        "H": 512,
+        "W": 512,
+        "C": 64,
+        "h": 1,
+        "w": 8,
+        "r": 2,
+        "shift": 4
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00015189219266176224,
+        "rel_l2": 0.00042616454463051363,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 0.9047039747238159,
+          "round_medians_ms": [
+            0.9041919708251953,
+            0.9047039747238159,
+            0.9062399864196777,
+            0.9041919708251953,
+            0.9052159786224365
+          ],
+          "round_spread_rel": 0.002263741126049138
+        },
+        "selected": {
+          "ms": 0.2908160090446472,
+          "round_medians_ms": [
+            0.2908160090446472,
+            0.2908160090446472,
+            0.2908160090446472,
+            0.2908160090446472,
+            0.289792001247406
+          ],
+          "round_spread_rel": 0.0035211534626486164
+        }
+      },
+      "speedup": 3.110915309290701
+    },
+    {
+      "name": "enc.1.0",
+      "shape": {
+        "B": 1,
+        "H": 256,
+        "W": 256,
+        "C": 128,
+        "h": 2,
+        "w": 8,
+        "r": 2,
+        "shift": 0
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00014648860087618232,
+        "rel_l2": 0.0004148940377121289,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 0.45824000239372253,
+          "round_medians_ms": [
+            0.4613119959831238,
+            0.4618239998817444,
+            0.45824000239372253,
+            0.4403199851512909,
+            0.4403199851512909
+          ],
+          "round_spread_rel": 0.04692740620225712
+        },
+        "selected": {
+          "ms": 0.23347200453281403,
+          "round_medians_ms": [
+            0.23347200453281403,
+            0.23347200453281403,
+            0.23347200453281403,
+            0.21606400609016418,
+            0.21606400609016418
+          ],
+          "round_spread_rel": 0.07456139539078306
+        }
+      },
+      "speedup": 1.9627192703925143
+    },
+    {
+      "name": "enc.1.1",
+      "shape": {
+        "B": 1,
+        "H": 256,
+        "W": 256,
+        "C": 128,
+        "h": 2,
+        "w": 8,
+        "r": 2,
+        "shift": 4
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00014770679990760982,
+        "rel_l2": 0.00042208475962174623,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 0.4710400104522705,
+          "round_medians_ms": [
+            0.4710400104522705,
+            0.4710400104522705,
+            0.4710400104522705,
+            0.4710400104522705,
+            0.4710400104522705
+          ],
+          "round_spread_rel": 0.0
+        },
+        "selected": {
+          "ms": 0.2170879989862442,
+          "round_medians_ms": [
+            0.2170879989862442,
+            0.2170879989862442,
+            0.21606400609016418,
+            0.2170879989862442,
+            0.2170879989862442
+          ],
+          "round_spread_rel": 0.004716948430414629
+        }
+      },
+      "speedup": 2.1698113790349045
+    },
+    {
+      "name": "enc.2.0",
+      "shape": {
+        "B": 1,
+        "H": 128,
+        "W": 128,
+        "C": 256,
+        "h": 4,
+        "w": 8,
+        "r": 2,
+        "shift": 0
+      },
+      "selected": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.0001367336808471009,
+        "rel_l2": 0.0004015568714852251,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 0.25804799795150757,
+          "round_medians_ms": [
+            0.25804799795150757,
+            0.25804799795150757,
+            0.25804799795150757,
+            0.25804799795150757,
+            0.25753599405288696
+          ],
+          "round_spread_rel": 0.001984142107999696
+        },
+        "selected": {
+          "ms": 0.26316800713539124,
+          "round_medians_ms": [
+            0.26316800713539124,
+            0.26316800713539124,
+            0.26316800713539124,
+            0.26316800713539124,
+            0.26316800713539124
+          ],
+          "round_spread_rel": 0.0
+        }
+      },
+      "speedup": 0.9805447127117941
+    },
+    {
+      "name": "enc.2.1",
+      "shape": {
+        "B": 1,
+        "H": 128,
+        "W": 128,
+        "C": 256,
+        "h": 4,
+        "w": 8,
+        "r": 2,
+        "shift": 4
+      },
+      "selected": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00013736769324168563,
+        "rel_l2": 0.00040473097774178766,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 0.32153600454330444,
+          "round_medians_ms": [
+            0.32256001234054565,
+            0.32153600454330444,
+            0.32153600454330444,
+            0.32153600454330444,
+            0.32204800844192505
+          ],
+          "round_spread_rel": 0.0031847375807747143
+        },
+        "selected": {
+          "ms": 0.3235839903354645,
+          "round_medians_ms": [
+            0.3235839903354645,
+            0.3235839903354645,
+            0.3235839903354645,
+            0.3235839903354645,
+            0.3235839903354645
+          ],
+          "round_spread_rel": 0.0
+        }
+      },
+      "speedup": 0.9936709297946513
+    }
+  ],
+  "speedup": 2.291917983469349
+}

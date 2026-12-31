@@ -1,0 +1,518 @@
+{
+  "metadata": {
+    "gpu_tag": "t4",
+    "device_name": "Tesla T4",
+    "compute_capability": "7.5",
+    "sm_count": 40,
+    "l2_bytes": 4194304,
+    "total_memory_bytes": 15637086208,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "tilelang": "0.1.15",
+    "nvidia_smi": "name, uuid, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], memory.total [MiB]\nTesla T4, GPU-redacted, 580.82.07, P0, 900 MHz, 5000 MHz, 15360 MiB",
+    "kernel_sha256": {
+      "_common.py": "8d402e7788cfba1b7fb37e0e6a5cc377ef91e8364e7598fc19f56f47b9dc0535",
+      "_runtime.py": "ea3d32e4f16820f46b1ad67a7b1e3436ec916239bea6aae9eecb84ebcd2b66af",
+      "ln_ffn_residual_block.py": "5aa8f25c97cfa6e9bce159f3bc2ce36720548170170e1eebfd64f3122f563e1b",
+      "ln_swin_attention_q1.py": "883fb974a0f1aa8fa83d7215aca2ed02ee89c034e15b0b67824a081a816d82b4",
+      "ln_swin_attention_q2.py": "8369c2815a2ed8b79578738277c9c1d727ff8d7764cc5f2b5282fdb3b12e95b7",
+      "ln_swin_attention_q3.py": "3b6c6e56ecaec0b3b565ebacadf25c0e325f6e2f57928f4ccf3b9e13655d8005",
+      "ln_swin_attention_q4.py": "0767eafe5e3017b983d82558ce42724c752493ac5d3c1c5f09882ab34cee94f8",
+      "ln_swin_attention_residual_block.py": "d61f2379e24ad85bcd102bb552b0b3b89466f26ccc79fb112cc05827a3b2dd30",
+      "ln_swin_transformer_block.py": "d6b08b27a4a0464d6088f29ecfc2e8ce964f081cdf7880c05d4d334d5bbd4413"
+    },
+    "timestamp_utc": "2026-11-20T08:23:32.044044+00:00"
+  },
+  "batch": 1,
+  "program_key": "unet_b1",
+  "plan": {
+    "enc.0.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.0.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.1.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "enc.2.0": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.1": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.2": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.3": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.4": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.5": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.6": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "enc.2.7": {
+      "attention": "q4",
+      "ffn": "staged"
+    },
+    "dec.0.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.0.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.0": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.1": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.2": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.3": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.4": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.5": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.6": {
+      "attention": "q1",
+      "ffn": "hsf"
+    },
+    "dec.1.7": {
+      "attention": "q1",
+      "ffn": "hsf"
+    }
+  },
+  "full_network": {
+    "torch_ref": {
+      "ms": 143.67176055908203,
+      "round_medians_ms": [
+        139.0079345703125,
+        140.94769287109375,
+        143.67176055908203,
+        145.80435180664062,
+        147.25662231445312
+      ],
+      "round_spread_rel": 0.05741342426682746
+    },
+    "selected": {
+      "ms": 89.04311752319336,
+      "round_medians_ms": [
+        88.30852890014648,
+        88.95779418945312,
+        89.04311752319336,
+        90.4260482788086,
+        90.86332702636719
+      ],
+      "round_spread_rel": 0.02869169675640845
+    }
+  },
+  "correctness": {
+    "finite": true,
+    "max_abs": 0.00390625,
+    "mean_abs": 0.000625901622697711,
+    "rel_l2": 0.0015174010800716752,
+    "pass": true
+  },
+  "blocks": [
+    {
+      "name": "enc.0.0",
+      "shape": {
+        "B": 1,
+        "H": 512,
+        "W": 512,
+        "C": 64,
+        "h": 1,
+        "w": 8,
+        "r": 2,
+        "shift": 0
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00014648718934040517,
+        "rel_l2": 0.0004181229876256921,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 4.583328008651733,
+          "round_medians_ms": [
+            4.621824026107788,
+            4.583328008651733,
+            4.562272071838379,
+            4.6747519969940186,
+            4.557711839675903
+          ],
+          "round_spread_rel": 0.025536063990441882
+        },
+        "selected": {
+          "ms": 2.529695987701416,
+          "round_medians_ms": [
+            2.529695987701416,
+            2.530832052230835,
+            2.381216049194336,
+            2.5287200212478638,
+            2.5307199954986572
+          ],
+          "round_spread_rel": 0.05914386699583066
+        }
+      },
+      "speedup": 1.811809810718137
+    },
+    {
+      "name": "enc.0.1",
+      "shape": {
+        "B": 1,
+        "H": 512,
+        "W": 512,
+        "C": 64,
+        "h": 1,
+        "w": 8,
+        "r": 2,
+        "shift": 4
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00015181428170762956,
+        "rel_l2": 0.00042627458353615573,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 4.752399921417236,
+          "round_medians_ms": [
+            4.751744031906128,
+            4.746592044830322,
+            4.752399921417236,
+            4.771343946456909,
+            4.8385279178619385
+          ],
+          "round_spread_rel": 0.01934514656843096
+        },
+        "selected": {
+          "ms": 2.52948796749115,
+          "round_medians_ms": [
+            2.52948796749115,
+            2.5699520111083984,
+            2.5325440168380737,
+            2.4371999502182007,
+            2.528607964515686
+          ],
+          "round_spread_rel": 0.05248179180779686
+        }
+      },
+      "speedup": 1.8787991808993905
+    },
+    {
+      "name": "enc.1.0",
+      "shape": {
+        "B": 1,
+        "H": 256,
+        "W": 256,
+        "C": 128,
+        "h": 2,
+        "w": 8,
+        "r": 2,
+        "shift": 0
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00014646153431385756,
+        "rel_l2": 0.00041483929067992893,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 2.3015679121017456,
+          "round_medians_ms": [
+            2.309664011001587,
+            2.265344023704529,
+            2.3015679121017456,
+            2.2685920000076294,
+            2.515679955482483
+          ],
+          "round_spread_rel": 0.10876756252191244
+        },
+        "selected": {
+          "ms": 2.5773119926452637,
+          "round_medians_ms": [
+            2.5795199871063232,
+            2.5802559852600098,
+            2.053887963294983,
+            2.5773119926452637,
+            2.5697280168533325
+          ],
+          "round_spread_rel": 0.20423139436245782
+        }
+      },
+      "speedup": 0.8930109814681365
+    },
+    {
+      "name": "enc.1.1",
+      "shape": {
+        "B": 1,
+        "H": 256,
+        "W": 256,
+        "C": 128,
+        "h": 2,
+        "w": 8,
+        "r": 2,
+        "shift": 4
+      },
+      "selected": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00014759262558072805,
+        "rel_l2": 0.00042206745105504714,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 2.3696000576019287,
+          "round_medians_ms": [
+            2.3527520895004272,
+            2.341231942176819,
+            2.3696000576019287,
+            2.373695969581604,
+            2.658239960670471
+          ],
+          "round_spread_rel": 0.1337812334518886
+        },
+        "selected": {
+          "ms": 2.5639679431915283,
+          "round_medians_ms": [
+            2.128864049911499,
+            2.6063519716262817,
+            2.523632049560547,
+            2.5639679431915283,
+            2.617103934288025
+          ],
+          "round_spread_rel": 0.1904235525537748
+        }
+      },
+      "speedup": 0.9241925445652577
+    },
+    {
+      "name": "enc.2.0",
+      "shape": {
+        "B": 1,
+        "H": 128,
+        "W": 128,
+        "C": 256,
+        "h": 4,
+        "w": 8,
+        "r": 2,
+        "shift": 0
+      },
+      "selected": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.0009765625,
+        "mean_abs": 0.00013673314242623746,
+        "rel_l2": 0.0004016424409917799,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 1.705664038658142,
+          "round_medians_ms": [
+            1.8576160073280334,
+            1.7262559533119202,
+            1.7039520144462585,
+            1.705664038658142,
+            1.7032960057258606
+          ],
+          "round_spread_rel": 0.09047502796833161
+        },
+        "selected": {
+          "ms": 1.8200640082359314,
+          "round_medians_ms": [
+            1.6035359501838684,
+            1.8938400149345398,
+            1.8200640082359314,
+            1.8201760053634644,
+            1.8198399543762207
+          ],
+          "round_spread_rel": 0.15950211829750102
+        }
+      },
+      "speedup": 0.9371450844255363
+    },
+    {
+      "name": "enc.2.1",
+      "shape": {
+        "B": 1,
+        "H": 128,
+        "W": 128,
+        "C": 256,
+        "h": 4,
+        "w": 8,
+        "r": 2,
+        "shift": 4
+      },
+      "selected": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "correctness": {
+        "finite": true,
+        "max_abs": 0.001953125,
+        "mean_abs": 0.00013724355085287243,
+        "rel_l2": 0.000404638818123704,
+        "pass": true
+      },
+      "timings": {
+        "torch_ref": {
+          "ms": 1.7059839963912964,
+          "round_medians_ms": [
+            1.8111359477043152,
+            1.7059839963912964,
+            1.7019039988517761,
+            1.70169597864151,
+            1.7260159850120544
+          ],
+          "round_spread_rel": 0.06415064226528844
+        },
+        "selected": {
+          "ms": 1.8184639811515808,
+          "round_medians_ms": [
+            2.0476640462875366,
+            1.8184639811515808,
+            1.8412479758262634,
+            1.818176031112671,
+            1.8182079792022705
+          ],
+          "round_spread_rel": 0.12619882359701048
+        }
+      },
+      "speedup": 0.9381456075423313
+    }
+  ],
+  "speedup": 1.613507753944704
+}

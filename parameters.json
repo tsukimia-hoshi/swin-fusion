@@ -1,0 +1,64 @@
+{
+  "protocol": "graph_default_ref_v1",
+  "training_split": "cal_core5",
+  "training_groups": [
+    "cal5_attn_B4_64x64_C80_h8_w16",
+    "cal5_attn_B1_256x256_C48_h1_w8",
+    "cal5_ffn_N65536_C512_r2"
+  ],
+  "model": {
+    "path": "selector/model.py",
+    "sha256": "15d7bea645a88b91967409babf097493d859008594a7655ce742d7597f586c8f"
+  },
+  "measurements": {
+    "l4": {
+      "measurements": {
+        "path": "results/graph_default/l4/selector/selector_l4.jsonl",
+        "sha256": "cd1e727c77446116737ad3f953819359cf706269fb106c59f98451c76789520c"
+      },
+      "metadata": {
+        "path": "results/graph_default/l4/selector/selector_l4.metadata.json",
+        "sha256": "e426d69597f0bec0ae10e4d558c7f01063a5c6e15d26b298ae151008d466fb46"
+      }
+    },
+    "t4": {
+      "measurements": {
+        "path": "results/graph_default/t4/selector/selector_t4.jsonl",
+        "sha256": "ae0b764118d5869ad6e17785cd272e9f848b868d6039e7339920b318afb1072d"
+      },
+      "metadata": {
+        "path": "results/graph_default/t4/selector/selector_t4.metadata.json",
+        "sha256": "21986a9b73e39127441d17bc6d8d2710a50044e1bd8313f9166b711848901b95"
+      }
+    },
+    "a100_40gb": {
+      "measurements": {
+        "path": "results/graph_default/a100_40gb/selector/selector_a100_40gb.jsonl",
+        "sha256": "db32358a508bd4caee9054d1d19dc2c92e636e5c4cc2f788e1649061e9e05e9d"
+      },
+      "metadata": {
+        "path": "results/graph_default/a100_40gb/selector/selector_a100_40gb.metadata.json",
+        "sha256": "ff9839d2131a39107c61e3f5bbd9827bcef35f64b0909a8ec122049614c32b9f"
+      }
+    }
+  },
+  "params": {
+    "l4": {
+      "etaK": 0.35458418448530826,
+      "etaI": 1.1890955159989414
+    },
+    "t4": {
+      "etaK": 0.4904645901280306,
+      "etaI": 0.9710469473366761
+    },
+    "a100_40gb": {
+      "etaK": 0.4728026377747807,
+      "etaI": 1.1157464864380524
+    }
+  },
+  "objective": {
+    "l4": 0.02754525962171527,
+    "t4": 0.03813339648095785,
+    "a100_40gb": 0.028485439410836325
+  }
+}

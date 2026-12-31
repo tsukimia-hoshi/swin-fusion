@@ -1,0 +1,1079 @@
+{
+  "gpu": "l4",
+  "models": {
+    "unet_b1": {
+      "enc.0.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.6": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "enc.2.7": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "dec.0.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      }
+    },
+    "unet_b4": {
+      "enc.0.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.0.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.1.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "enc.2.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.0.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.6": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "dec.1.7": {
+        "attention": "q1",
+        "ffn": "hsf"
+      }
+    },
+    "swinir_s_128x128_b1": {
+      "layers.0.blocks.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.0": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.1": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.2": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.3": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.4": {
+        "attention": "q1",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.5": {
+        "attention": "q1",
+        "ffn": "hsf"
+      }
+    },
+    "swinir_s_128x128_b4": {
+      "layers.0.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      }
+    },
+    "swinir_s_256x256_b1": {
+      "layers.0.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.0": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.1": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.2": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.3": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.4": {
+        "attention": "q2",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.5": {
+        "attention": "q2",
+        "ffn": "staged"
+      }
+    },
+    "swinir_m_128x128_b1": {
+      "layers.0.blocks.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.0.blocks.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.1.blocks.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.2.blocks.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.3.blocks.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.4.blocks.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.4.blocks.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.4.blocks.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.4.blocks.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.4.blocks.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.4.blocks.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.5.blocks.0": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.5.blocks.1": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.5.blocks.2": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.5.blocks.3": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.5.blocks.4": {
+        "attention": "q4",
+        "ffn": "staged"
+      },
+      "layers.5.blocks.5": {
+        "attention": "q4",
+        "ffn": "staged"
+      }
+    },
+    "swinir_m_128x128_b4": {
+      "layers.0.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      }
+    },
+    "swinir_m_256x256_b1": {
+      "layers.0.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.0.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.1.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.2.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.3.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.4.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.0": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.1": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.2": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.3": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.4": {
+        "attention": "q2",
+        "ffn": "hsf"
+      },
+      "layers.5.blocks.5": {
+        "attention": "q2",
+        "ffn": "hsf"
+      }
+    }
+  },
+  "provenance": {
+    "parameters": {
+      "path": "parameters.json",
+      "sha256": "8cd45dbce6ad74bde9b867ab93dc3ce2fbfc2ee26e3d9b484373c9ed8af8eec2"
+    },
+    "model": {
+      "path": "selector/model.py",
+      "sha256": "15d7bea645a88b91967409babf097493d859008594a7655ce742d7597f586c8f"
+    },
+    "manifest_source": {
+      "path": "scripts/e2e_plan.py",
+      "sha256": "d19756d262c9e4e154a926f012eeb5b0ba1fb09cb11633e2df762623a0dfe93f"
+    },
+    "profile": {
+      "path": "selector/profiles/profile_l4.json",
+      "sha256": "936053b6c5a88adbe9e75610f3768ebe83158cb7129f58bed0199eb4c1657201"
+    }
+  }
+}

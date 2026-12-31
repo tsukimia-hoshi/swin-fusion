@@ -1,0 +1,23 @@
+==PROF== Connected to process 58619 (/usr/bin/python3.13)
+==PROF== Disconnected from process 58619
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","dram__bytes_read.sum","byte","228,824,320"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","dram__bytes_write.sum","byte","1,262,809,216"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed","%","34.99"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","gpu__time_duration.sum","ns","14,221,280"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","launch__block_size","","128"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","launch__grid_size","","1,024"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","launch__occupancy_limit_blocks","block","24"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","launch__registers_per_thread","register/thread","255"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","launch__shared_mem_per_block_dynamic","byte/block","25,088"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","lts__throughput.avg.pct_of_peak_sustained_elapsed","%","85.65"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","sm__inst_executed_pipe_tensor_op_hmma.avg.pct_of_peak_sustained_active","%","23.47"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","sm__inst_executed_pipe_tensor_op_hmma.avg.pct_of_peak_sustained_elapsed","%","22.88"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_active","%","46.93"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed","%","45.76"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","sm__throughput.avg.pct_of_peak_sustained_elapsed","%","45.76"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","sm__warps_active.avg.pct_of_peak_sustained_active","%","16.36"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","smsp__inst_executed_op_local_ld.sum","inst","16,515,072"
+"0","58619","python3.13","127.0.0.1","main_kernel","1","7","(128, 1, 1)","(1024, 1, 1)","0","8.9","Command line profiler metrics","smsp__inst_executed_op_local_st.sum","inst","15,892,480"
+
+---STDERR---

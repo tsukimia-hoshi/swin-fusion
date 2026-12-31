@@ -1,0 +1,54 @@
+Source width rules {('l4', 'attention'): (112.0, 'q1', 'q4'), ('l4', 'ffn'): (160.0, 'hsf', 'staged'), ('t4', 'attention'): (72.0, 'q1', 'q3'), ('t4', 'ffn'): (224.0, 'hsf', 'staged'), ('a100_40gb', 'attention'): (224.0, 'q3', 'q4'), ('a100_40gb', 'ffn'): (160.0, 'hsf', 'staged')}
+all graph / BCM 1.2499 W/T/L 48 18 3
+all fixed / BCM 1.0864 W/T/L 34 22 13
+all width / BCM 1.0457 W/T/L 16 45 8
+attention graph / BCM 1.36418 W/T/L 37 0 2
+attention fixed / BCM 1.06452 W/T/L 23 4 12
+attention width / BCM 1.02781 W/T/L 13 18 8
+ffn graph / BCM 1.11552 W/T/L 11 18 1
+ffn fixed / BCM 1.11552 W/T/L 11 18 1
+ffn width / BCM 1.06942 W/T/L 3 27 0
+a100_40gb graph / BCM 1.3131 W/T/L 17 6 0
+a100_40gb fixed / BCM 1.09845 W/T/L 9 9 5
+a100_40gb width / BCM 0.99247 W/T/L 2 16 5
+l4 graph / BCM 1.2834 W/T/L 16 6 1
+l4 fixed / BCM 1.10826 W/T/L 13 7 3
+l4 width / BCM 1.00664 W/T/L 2 21 0
+t4 graph / BCM 1.15869 W/T/L 15 6 2
+t4 fixed / BCM 1.0533 W/T/L 12 6 5
+t4 width / BCM 1.14454 W/T/L 12 8 3
+val18 graph / BCM 1.18269 W/T/L 36 15 3
+val18 fixed / BCM 1.08695 W/T/L 28 19 7
+val18 width / BCM 1.0499 W/T/L 14 36 4
+val_ext graph / BCM 1.52506 W/T/L 12 3 0
+val_ext fixed / BCM 1.08442 W/T/L 6 3 6
+val_ext width / BCM 1.03073 W/T/L 2 9 4
+fixed 31 1.11429 1.815 16 1.0849
+width 45 1.07255 2.217 8 1.1698
+prior 49 1.03879 1.661 5 1.0368
+no_dispatch 38 1.16208 2.275 19 1.0979
+peak_gemm 50 1.03706 1.661 4 1.0387
+no_cache_credit 52 1.01871 1.236 1 1.0264
+bcm 54 1.02567 1.418 3 1.032
+Oracle including graph 1.0259883173755426
+Graph strictly faster than all candidates 1
+Candidates timed 210 sum of per-route median times (ms) 41.406464014202356
+Fixed q1 {'n': 35, 'exact': 8, 'within5': 12, 'geomean': 2.1211884215421497, 'worst': 24.31249965183406, 'above20': 18, 'total_ratio': 2.2185695369841714}
+Fixed q2 {'n': 37, 'exact': 3, 'within5': 5, 'geomean': 1.6938715309984287, 'worst': 11.187499722888333, 'above20': 24, 'total_ratio': 1.6473954952587317}
+Fixed q3 {'n': 39, 'exact': 14, 'within5': 20, 'geomean': 1.096253093928744, 'worst': 1.720930307324605, 'above20': 8, 'total_ratio': 1.0854006035210157}
+Fixed q4 {'n': 39, 'exact': 15, 'within5': 17, 'geomean': 1.3075672554232394, 'worst': 2.4289366227365936, 'above20': 17, 'total_ratio': 1.3311088468463763}
+Fixed hsf {'n': 30, 'exact': 13, 'within5': 13, 'geomean': 2.129529417282871, 'worst': 50.135487900073684, 'above20': 14, 'total_ratio': 3.6007341684490504}
+Fixed staged {'n': 30, 'exact': 17, 'within5': 18, 'geomean': 1.1381879399083903, 'worst': 1.8148147524352058, 'above20': 8, 'total_ratio': 1.0842098937417937}
+Best fixed l4 attention q3
+Best fixed l4 ffn staged
+Best fixed t4 attention q3
+Best fixed t4 ffn staged
+Best fixed a100_40gb attention q3
+Best fixed a100_40gb ffn staged
+Sweep q2_ms {'n': 17, 'exact': 4, 'within5': 5, 'geomean': 1.1922541524338142, 'worst': 1.569408746322181, 'above20': 8, 'total_ratio': 1.2167248165725437}
+Sweep q4_ms {'n': 17, 'exact': 4, 'within5': 4, 'geomean': 1.5027332201219754, 'worst': 3.7619046794109106, 'above20': 11, 'total_ratio': 1.2084786866883472}
+Sweep selected_ms {'n': 17, 'exact': 10, 'within5': 10, 'geomean': 1.1180427058337372, 'worst': 1.7131630562955558, 'above20': 5, 'total_ratio': 1.1315149480218059}
+swinir_m 9 1.1121334955129798 2.085225970340057 0.0009765625 0.0004157712374362582
+swinir_s 9 2.116464740162234 2.5973069172836367 0.0029296875 0.0009082690983112857
+unet 6 1.613507753944704 3.348152201174315 0.0045166015625 0.001517971466044568
+Python 3.12.3 31 sweeps; median ms per 69, us per choice: 4.217099998641061 61.11739128465305

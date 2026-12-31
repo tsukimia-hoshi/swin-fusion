@@ -1,0 +1,388 @@
+{
+  "metadata": {
+    "gpu_tag": "t4",
+    "device_name": "Tesla T4",
+    "compute_capability": "7.5",
+    "sm_count": 40,
+    "l2_bytes": 4194304,
+    "total_memory_bytes": 15637086208,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "tilelang": "0.1.15",
+    "nvidia_smi": "name, uuid, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], memory.total [MiB]\nTesla T4, GPU-redacted, 580.82.07, P0, 1170 MHz, 5000 MHz, 15360 MiB",
+    "kernel_sha256": {
+      "_common.py": "8d402e7788cfba1b7fb37e0e6a5cc377ef91e8364e7598fc19f56f47b9dc0535",
+      "_runtime.py": "ea3d32e4f16820f46b1ad67a7b1e3436ec916239bea6aae9eecb84ebcd2b66af",
+      "ln_ffn_residual_block.py": "5aa8f25c97cfa6e9bce159f3bc2ce36720548170170e1eebfd64f3122f563e1b",
+      "ln_swin_attention_q1.py": "883fb974a0f1aa8fa83d7215aca2ed02ee89c034e15b0b67824a081a816d82b4",
+      "ln_swin_attention_q2.py": "8369c2815a2ed8b79578738277c9c1d727ff8d7764cc5f2b5282fdb3b12e95b7",
+      "ln_swin_attention_q3.py": "3b6c6e56ecaec0b3b565ebacadf25c0e325f6e2f57928f4ccf3b9e13655d8005",
+      "ln_swin_attention_q4.py": "0767eafe5e3017b983d82558ce42724c752493ac5d3c1c5f09882ab34cee94f8",
+      "ln_swin_attention_residual_block.py": "d61f2379e24ad85bcd102bb552b0b3b89466f26ccc79fb112cc05827a3b2dd30",
+      "ln_swin_transformer_block.py": "d6b08b27a4a0464d6088f29ecfc2e8ce964f081cdf7880c05d4d334d5bbd4413"
+    },
+    "timestamp_utc": "2026-11-20T07:30:44.533796+00:00"
+  },
+  "cells": [
+    {
+      "tokens": 65536,
+      "C": 64,
+      "r": 2,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.660890696570277e-05,
+            "rel_l2": 0.00020960918447109777,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.36048001050949097,
+          "graph_round_medians_ms": [
+            0.430431991815567,
+            0.43036800622940063,
+            0.3338879942893982,
+            0.36048001050949097,
+            0.34697601199150085
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 5.721176421502605e-08,
+            "rel_l2": 5.692959000327619e-06,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.5825279951095581,
+          "graph_round_medians_ms": [
+            0.6536639928817749,
+            0.5825279951095581,
+            0.5737280249595642,
+            0.571008026599884,
+            0.5960000157356262
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 64,
+      "r": 4,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.616930088261142e-05,
+            "rel_l2": 0.00020925513796371154,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.7557119727134705,
+          "graph_round_medians_ms": [
+            0.7931839823722839,
+            0.7932800054550171,
+            0.706496000289917,
+            0.7557119727134705,
+            0.6620799899101257
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 6.070331437513232e-08,
+            "rel_l2": 5.999727160337175e-06,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 0.9266240000724792,
+          "graph_round_medians_ms": [
+            1.0155199766159058,
+            0.9137600064277649,
+            0.8990399837493896,
+            0.9266240000724792,
+            0.9321600198745728
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 128,
+      "r": 2,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.657983951503411e-05,
+            "rel_l2": 0.00021015581365810363,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.1778559684753418,
+          "graph_round_medians_ms": [
+            0.8724480271339417,
+            1.2008320093154907,
+            1.1778559684753418,
+            1.5362240076065063,
+            1.063904047012329
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.189555405289866e-07,
+            "rel_l2": 8.326765861188417e-06,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.17302405834198,
+          "graph_round_medians_ms": [
+            1.1480319499969482,
+            1.1809600591659546,
+            1.17302405834198,
+            1.3389439582824707,
+            1.1344319581985474
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 128,
+      "r": 4,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.663502765353769e-05,
+            "rel_l2": 0.0002098253730384883,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 2.1309120655059814,
+          "graph_round_medians_ms": [
+            2.125823974609375,
+            2.1309120655059814,
+            1.7111040353775024,
+            2.3156158924102783,
+            2.364351987838745
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.1270617505942937e-07,
+            "rel_l2": 8.09949490887933e-06,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 1.9580800533294678,
+          "graph_round_medians_ms": [
+            1.8827199935913086,
+            2.473759889602661,
+            1.8468159437179565,
+            1.9580800533294678,
+            1.9701119661331177
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 256,
+      "r": 2,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.65979930292815e-05,
+            "rel_l2": 0.00020988449503822233,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 3.9041919708251953,
+          "graph_round_medians_ms": [
+            3.9660799503326416,
+            3.5111680030822754,
+            3.9041919708251953,
+            3.8522560596466064,
+            3.968672037124634
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.8958263581225765e-07,
+            "rel_l2": 1.037589059616595e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 3.037152051925659,
+          "graph_round_medians_ms": [
+            3.688159942626953,
+            2.6644480228424072,
+            3.0043840408325195,
+            3.816927909851074,
+            3.037152051925659
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 256,
+      "r": 4,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.714267849223688e-05,
+            "rel_l2": 0.00021079773186745944,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 7.059360027313232,
+          "graph_round_medians_ms": [
+            7.059360027313232,
+            7.08403205871582,
+            7.017856121063232,
+            7.075839996337891,
+            6.95747184753418
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 1.950863293131988e-07,
+            "rel_l2": 1.058459908438846e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 6.635903835296631,
+          "graph_round_medians_ms": [
+            6.635903835296631,
+            6.5372161865234375,
+            6.5365118980407715,
+            6.683104038238525,
+            6.68390417098999
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 512,
+      "r": 2,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.670720515307039e-05,
+            "rel_l2": 0.00021013236460663812,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 25.02124786376953,
+          "graph_round_medians_ms": [
+            24.9421443939209,
+            25.012191772460938,
+            25.02124786376953,
+            25.55183982849121,
+            25.517696380615234
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.001953125,
+            "mean_abs": 3.101892502854753e-07,
+            "rel_l2": 1.3296604273608793e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 11.353728294372559,
+          "graph_round_medians_ms": [
+            11.290656089782715,
+            11.352383613586426,
+            11.353728294372559,
+            11.635231971740723,
+            11.637151718139648
+          ]
+        }
+      }
+    },
+    {
+      "tokens": 65536,
+      "C": 512,
+      "r": 4,
+      "variants": {
+        "hsf": {
+          "group": "hsf",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 7.638410897925496e-05,
+            "rel_l2": 0.0002095663211528689,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 54.480289459228516,
+          "graph_round_medians_ms": [
+            52.11619186401367,
+            53.46137619018555,
+            54.480289459228516,
+            55.78278350830078,
+            56.952510833740234
+          ]
+        },
+        "torch_ref": {
+          "group": "staged",
+          "correctness": {
+            "finite": true,
+            "max_abs": 0.00390625,
+            "mean_abs": 3.143379387893219e-07,
+            "rel_l2": 1.3401092907096161e-05,
+            "pass": true
+          },
+          "status": "ok",
+          "graph_ms": 22.66921615600586,
+          "graph_round_medians_ms": [
+            21.45894432067871,
+            21.860671997070312,
+            22.66921615600586,
+            22.672927856445312,
+            23.116416931152344
+          ]
+        }
+      }
+    }
+  ]
+}

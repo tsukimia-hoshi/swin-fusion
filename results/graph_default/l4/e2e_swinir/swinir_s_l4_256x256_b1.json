@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "gpu_tag": "l4",
+    "device_name": "NVIDIA L4",
+    "compute_capability": "8.9",
+    "sm_count": 58,
+    "l2_bytes": 50331648,
+    "total_memory_bytes": 23659151360,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "tilelang": "0.1.15",
+    "nvidia_smi": "name, uuid, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], memory.total [MiB]\nNVIDIA L4, GPU-redacted, 580.82.07, P0, 1050 MHz, 6251 MHz, 23034 MiB",
+    "kernel_sha256": {
+      "_common.py": "8d402e7788cfba1b7fb37e0e6a5cc377ef91e8364e7598fc19f56f47b9dc0535",
+      "_runtime.py": "ea3d32e4f16820f46b1ad67a7b1e3436ec916239bea6aae9eecb84ebcd2b66af",
+      "ln_ffn_residual_block.py": "5aa8f25c97cfa6e9bce159f3bc2ce36720548170170e1eebfd64f3122f563e1b",
+      "ln_swin_attention_q1.py": "883fb974a0f1aa8fa83d7215aca2ed02ee89c034e15b0b67824a081a816d82b4",
+      "ln_swin_attention_q2.py": "8369c2815a2ed8b79578738277c9c1d727ff8d7764cc5f2b5282fdb3b12e95b7",
+      "ln_swin_attention_q3.py": "3b6c6e56ecaec0b3b565ebacadf25c0e325f6e2f57928f4ccf3b9e13655d8005",
+      "ln_swin_attention_q4.py": "0767eafe5e3017b983d82558ce42724c752493ac5d3c1c5f09882ab34cee94f8",
+      "ln_swin_attention_residual_block.py": "d61f2379e24ad85bcd102bb552b0b3b89466f26ccc79fb112cc05827a3b2dd30",
+      "ln_swin_transformer_block.py": "d6b08b27a4a0464d6088f29ecfc2e8ce964f081cdf7880c05d4d334d5bbd4413"
+    },
+    "timestamp_utc": "2026-11-20T08:48:55.455504+00:00"
+  },
+  "model": "swinir_s",
+  "spec": {
+    "embed_dim": 60,
+    "depths": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "num_heads": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "window_size": 8,
+    "mlp_ratio": 2.0,
+    "upsampler": "pixelshuffledirect"
+  },
+  "H": 256,
+  "W": 256,
+  "B": 1,
+  "program_key": "swinir_s_256x256_b1",
+  "weights": "random_initialized",
+  "plan": {
+    "layers.0.blocks.0": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.0.blocks.1": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.0.blocks.2": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.0.blocks.3": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.0.blocks.4": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.0.blocks.5": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.1.blocks.0": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.1.blocks.1": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.1.blocks.2": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.1.blocks.3": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.1.blocks.4": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.1.blocks.5": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.2.blocks.0": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.2.blocks.1": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.2.blocks.2": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.2.blocks.3": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.2.blocks.4": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.2.blocks.5": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.3.blocks.0": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.3.blocks.1": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.3.blocks.2": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.3.blocks.3": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.3.blocks.4": {
+      "attention": "q2",
+      "ffn": "staged"
+    },
+    "layers.3.blocks.5": {
+      "attention": "q2",
+      "ffn": "staged"
+    }
+  },
+  "full_network": {
+    "torch_ref": {
+      "ms": 42.08332824707031,
+      "round_medians_ms": [
+        42.16268730163574,
+        41.79507255554199,
+        41.96607971191406,
+        42.08332824707031,
+        42.16217613220215
+      ],
+      "round_spread_rel": 0.00873540096295359
+    },
+    "selected": {
+      "ms": 16.350719451904297,
+      "round_medians_ms": [
+        16.342016220092773,
+        16.541184425354004,
+        16.24934482574463,
+        16.350719451904297,
+        16.42751979827881
+      ],
+      "round_spread_rel": 0.017848731394836923
+    }
+  },
+  "correctness": {
+    "finite": true,
+    "max_abs": 0.002197265625,
+    "mean_abs": 0.0003258217475377023,
+    "rel_l2": 0.0009077370133986636,
+    "pass": true
+  },
+  "speedup": 2.5737906133646646
+}
